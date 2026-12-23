@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-label="Зимний кубок 2DIV">
+  <rect width="1600" height="800" fill="#0f2823"/>
+  <g stroke="#27473f" stroke-width="1">
+    <path d="M0 160H1600M0 320H1600M0 480H1600M0 640H1600"/>
+    <path d="M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800M1200 0V800M1400 0V800"/>
+  </g>
+  <circle cx="1190" cy="390" r="270" fill="#e9f4dc"/>
+  <circle cx="1190" cy="390" r="190" fill="#0f2823"/>
+  <path d="M1190 200A190 190 0 0 1 1372 468L1190 390Z" fill="#b8f26b"/>
+  <path d="M905 250C790 250 790 470 905 470" fill="none" stroke="#e9f4dc" stroke-width="26" stroke-linecap="round"/>
+  <path d="M1475 250C1590 250 1590 470 1475 470" fill="none" stroke="#e9f4dc" stroke-width="26" stroke-linecap="round"/>
+  <path d="M1110 560H1270L1240 650H1140Z" fill="#e9f4dc"/>
+  <rect x="1060" y="650" width="260" height="30" rx="4" fill="#e9f4dc"/>
+  <g fill="#b8f26b" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <text x="104" y="120" font-size="24" font-weight="600" letter-spacing="6">2DIV · SEASON 04</text>
+    <text x="96" y="356" font-size="168" font-weight="800" letter-spacing="-6">WINTER</text>
+    <text x="96" y="512" font-size="168" font-weight="800" letter-spacing="-6" fill="#e9f4dc">CUP</text>
+    <text x="104" y="610" font-size="30" font-weight="500" fill="#9bb8ad">VALORANT 5×5 · DOUBLE ELIMINATION</text>
+  </g>
+  <g fill="#e9f4dc" opacity="0.8">
+    <circle cx="480" cy="110" r="4"/><circle cx="560" cy="180" r="3"/><circle cx="640" cy="90" r="5"/>
+    <circle cx="760" cy="140" r="3"/><circle cx="860" cy="70" r="4"/><circle cx="1500" cy="120" r="4"/>
+    <circle cx="1520" cy="700" r="3"/><circle cx="60" cy="720" r="4"/>
+  </g>
+  <rect x="0" y="760" width="1600" height="40" fill="#b8f26b"/>
+  <g fill="#0f2823" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4">
+    <text x="104" y="786">COMMUNITY TOURNAMENT</text>
+    <text x="1270" y="786">2DIV.EVENTS</text>
+  </g>
+</svg>

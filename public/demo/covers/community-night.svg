@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-label="Вечер сообщества">
+  <rect width="1600" height="800" fill="#e9e3d4"/>
+  <rect x="0" y="0" width="72" height="800" fill="#1b2a41"/>
+  <g fill="none" stroke="#1b2a41" stroke-width="2" opacity="0.22">
+    <path d="M72 200H1600M72 400H1600M72 600H1600"/>
+    <path d="M400 0V800M800 0V800M1200 0V800"/>
+  </g>
+  <circle cx="1140" cy="390" r="190" fill="#1b2a41"/>
+  <circle cx="1140" cy="390" r="120" fill="#e9e3d4"/>
+  <circle cx="1140" cy="390" r="58" fill="#e06a3b"/>
+  <circle cx="850" cy="300" r="46" fill="#1b2a41"/>
+  <circle cx="850" cy="470" r="46" fill="#e06a3b"/>
+  <circle cx="1430" cy="330" r="46" fill="#e06a3b"/>
+  <circle cx="1430" cy="470" r="46" fill="#1b2a41"/>
+  <path d="M896 300L990 360M896 470L990 420M1384 330L1290 360M1384 470L1290 420" stroke="#1b2a41" stroke-width="4"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" fill="#1b2a41">
+    <text x="132" y="118" font-size="24" font-weight="700" letter-spacing="6">2DIV · COMMUNITY</text>
+    <text x="124" y="330" font-size="158" font-weight="800" letter-spacing="-6">COMMUNITY</text>
+    <text x="124" y="470" font-size="158" font-weight="800" letter-spacing="-6">NIGHT</text>
+    <text x="132" y="566" font-size="28" font-weight="600" fill="#4d5665">ЗНАКОМИМСЯ · ОБЩАЕМСЯ · ИГРАЕМ ВМЕСТЕ</text>
+  </g>
+  <g fill="#e06a3b">
+    <rect x="132" y="628" width="84" height="12"/>
+    <rect x="228" y="628" width="28" height="12" fill="#1b2a41"/>
+    <rect x="268" y="628" width="12" height="12" fill="#1b2a41"/>
+  </g>
+  <text x="132" y="728" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#4d5665">СОЗВОНЫ · ВСТРЕЧИ · ПРАЗДНИКИ</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-label="Кооп-вечер">
+  <rect width="1600" height="800" fill="#0d1b22"/>
+  <rect x="0" y="0" width="1600" height="800" fill="none"/>
+  <g fill="#d6e7c8">
+    <circle cx="1210" cy="230" r="150"/>
+    <circle cx="1265" cy="190" r="150" fill="#0d1b22"/>
+  </g>
+  <g fill="#d6e7c8" opacity="0.85">
+    <circle cx="1040" cy="110" r="3"/><circle cx="1120" cy="70" r="2"/><circle cx="1400" cy="120" r="3"/>
+    <circle cx="1480" cy="210" r="2"/><circle cx="1360" cy="390" r="2.5"/><circle cx="980" cy="190" r="2"/>
+    <circle cx="1460" cy="520" r="3"/><circle cx="980" cy="440" r="2"/>
+  </g>
+  <rect x="0" y="610" width="1600" height="190" fill="#142c35"/>
+  <g fill="none" stroke="#4c7a7c" stroke-width="10">
+    <path d="M80 610V390H260V610"/>
+    <path d="M180 390V280H380V390"/>
+    <path d="M1480 610V430H1340V610"/>
+  </g>
+  <g fill="#f0a35e">
+    <rect x="300" y="520" width="180" height="36" rx="18" transform="rotate(-8 300 520)"/>
+    <rect x="620" y="538" width="180" height="36" rx="18" transform="rotate(6 620 538)" fill="#d6e7c8"/>
+    <rect x="940" y="520" width="120" height="36" rx="18" transform="rotate(-5 940 520)" fill="#9fc6e8"/>
+  </g>
+  <g fill="none" stroke="#f0a35e" stroke-width="8" stroke-linecap="round">
+    <path d="M470 360L560 300L640 380L760 310L850 390L950 330"/>
+  </g>
+  <circle cx="470" cy="360" r="14" fill="#f0a35e"/>
+  <circle cx="760" cy="310" r="14" fill="#f0a35e"/>
+  <circle cx="950" cy="330" r="14" fill="#f0a35e"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <text x="96" y="108" font-size="24" font-weight="600" letter-spacing="6" fill="#f0a35e">2DIV · GAME NIGHT</text>
+    <text x="92" y="264" font-size="148" font-weight="800" letter-spacing="-5" fill="#f3f7ec">CO-OP</text>
+    <text x="92" y="398" font-size="148" font-weight="800" letter-spacing="-5" fill="#f3f7ec">NIGHT</text>
+    <text x="98" y="470" font-size="28" font-weight="500" fill="#9db7b6">LETHAL COMPANY · 6 SLOTS · ONE MOON</text>
+  </g>
+  <g transform="translate(1320 640)">
+    <rect x="0" y="0" width="180" height="44" rx="4" fill="#f0a35e"/>
+    <text x="16" y="29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#0d1b22">CREW: 6/6</text>
+  </g>
+</svg>

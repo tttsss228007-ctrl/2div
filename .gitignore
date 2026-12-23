@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# local caches and temp files
+/.cache/
+/.tmp/
+/.demo-data/
+/.docker/
+/playwright-report/
+/test-results/
+/coverage/
+
+# env and secrets
+.env
+.env.*
+!.env.example
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log

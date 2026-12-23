@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-label="Квиз-вечер">
+  <rect width="1600" height="800" fill="#d99a2b"/>
+  <g fill="none" stroke="#3b2a12" stroke-width="2" opacity="0.25">
+    <circle cx="1180" cy="390" r="310"/>
+    <circle cx="1180" cy="390" r="230"/>
+    <circle cx="1180" cy="390" r="150"/>
+  </g>
+  <circle cx="1180" cy="390" r="112" fill="#3b2a12"/>
+  <text x="1180" y="462" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="176" font-weight="800" fill="#f6eedc">?</text>
+  <g fill="#3b2a12">
+    <rect x="140" y="520" width="250" height="94" rx="8"/>
+    <rect x="420" y="520" width="250" height="94" rx="8" fill="#f6eedc"/>
+    <rect x="700" y="520" width="250" height="94" rx="8" fill="#f6eedc"/>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">
+    <text x="170" y="577" fill="#f6eedc">A · ИГРЫ 2000-Х</text>
+    <text x="450" y="577" fill="#3b2a12">B · КИНО</text>
+    <text x="730" y="577" fill="#3b2a12">C · МУЗЫКА</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" fill="#3b2a12">
+    <text x="96" y="112" font-size="24" font-weight="700" letter-spacing="6">2DIV · QUIZ NIGHT</text>
+    <text x="88" y="324" font-size="186" font-weight="800" letter-spacing="-8">QUIZ</text>
+    <text x="88" y="462" font-size="186" font-weight="800" letter-spacing="-8">NIGHT</text>
+    <text x="98" y="694" font-size="26" font-weight="600">5 РАУНДОВ · КОМАНДЫ 2–5 ЧЕЛОВЕК · ОДИН КУБОК</text>
+  </g>
+  <g fill="#f6eedc">
+    <circle cx="770" cy="128" r="8"/><circle cx="820" cy="180" r="4"/><circle cx="720" cy="200" r="5"/>
+    <circle cx="1510" cy="670" r="7"/>
+  </g>
+  <rect x="0" y="756" width="1600" height="44" fill="#3b2a12"/>
+  <text x="98" y="784" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#f6eedc">NEW YEAR SPECIAL · 2DIV.EVENTS</text>
+</svg>
